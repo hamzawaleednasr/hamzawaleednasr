@@ -8,10 +8,10 @@
   <img src="https://readme-typing-svg.herokuapp.com/?lines=CS%20%26%20AI%20Student%20at%20Al-Azhar;.NET%20Backend%20Developer;Strong%20OOP%20%26%20Problem%20Solving;Content%20Creator%20%7C%20LearnCodeEasily&font=Fira%20Code&center=true&width=520&height=45&color=00C0FF&vCenter=true&size=22">
 </p>
 
-| Project | What it is | Stack |
-|---|---|---|
-| [Mojahed Bookstore](https://mojahed.app) | Online bookstore for a real client: catalog, checkout, shipping and admin. Load-tested on public browsing pages at 750 concurrent users (99.99% success). Private repository. | ASP.NET Core, EF Core, PostgreSQL |
-| [Al Shawwa Restaurant](https://alshawwa.restaurant) | Platform that syncs a restaurant's cashier tickets to a cloud admin dashboard. Built with one other developer; I built the local agent, the Windows app, the signed updater and the admin dashboard. Private repository. | C#, PostgreSQL |
+<p align="center">
+  <img src="https://media.giphy.com/media/v1.Y2lkPWVjZjA1ZTQ3aXh0aXN4ZWI5YnJmZjU0NXhrazhncWhnOXRtMGZ0OGo4enVlZnJlZCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/GghGKaZ8JeHJx0apQC/giphy.gif" width="150"/>
+
+</p>
 
 ---
 
