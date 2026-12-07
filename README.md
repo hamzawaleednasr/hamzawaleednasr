@@ -61,7 +61,7 @@
   <a href="https://www.linkedin.com/in/hamzawaleednasr/">
     <img src="https://img.shields.io/badge/LinkedIn-HamzaWaleed-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
   </a>
-  <a href="mailto:اhamzawaleednasr@gmail.com">
+  <a href="mailto:hamzawaleednasr@gmail.com">
     <img src="https://img.shields.io/badge/Gmail-Contact%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
   </a>
 </p>
