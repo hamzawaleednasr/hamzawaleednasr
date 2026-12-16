@@ -27,8 +27,8 @@
 ## 🧰 Tech Stack
 
 <p>
-        <img src="https://go-skill-icons.vercel.app/api/icons?i=cs,dotnet,sqlserver,postgresql,html,css,js,py,cpp,git,postman,visualstudio&perline=5" style="height:170px;"/> &nbsp;
-</p> 
+    <img src="https://skillicons.dev/icons?i=cs,dotnet,postgres,html,css,js,py,cpp,git,postman,visualstudio&perline=5" />
+</p>
  
  ---
 
